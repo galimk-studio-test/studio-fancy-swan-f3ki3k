@@ -132,33 +132,33 @@ body { background: var(--color-bg); color: var(--color-text); font-family: Inter
 #app { display: flex; flex-direction: column; min-width: 0; container-type: size; background: var(--color-bg); }
 .widget-header { flex-shrink: 0; min-height: 32px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 5px 10px 3px; }
 .brand { display: flex; align-items: center; gap: 7px; min-width: 0; }
-.brand-mark { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 8px; background: var(--color-primary); color: var(--color-primary-foreground); font-size: 15px; font-weight: 800; }
+.brand-mark { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 8px; background: color-mix(in srgb, var(--color-primary) 82%, var(--color-destructive)); color: var(--color-primary-foreground); font-size: 15px; font-weight: 800; }
 .brand-copy { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; }
 .eyebrow { color: var(--color-text-muted); font-size: 8px; font-weight: 800; letter-spacing: .09em; }
 .brand-name { color: var(--color-text); font-size: 11px; font-weight: 700; }
 .context-button { max-width: 120px; padding: 4px 7px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-card); color: var(--color-text-muted); font: inherit; font-size: 9px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.context-button:not(:disabled) { color: var(--color-accent-foreground); background: var(--color-accent); cursor: pointer; }
+.context-button:not(:disabled) { color: var(--color-accent-foreground); background: color-mix(in srgb, var(--color-accent) 84%, var(--color-destructive)); cursor: pointer; }
 .widget-body { flex: 1; min-height: 0; display: flex; padding: 0 8px 7px; }
 .state-panel { display: none; }
 .state-panel.is-visible { display: flex; flex: 1; min-height: 0; width: 100%; flex-direction: column; }
-.calculator-panel { overflow: hidden; border: 1px solid var(--color-border); border-radius: 11px; background: var(--color-card); }
+.calculator-panel { overflow: hidden; border: 1px solid color-mix(in srgb, var(--color-border) 78%, var(--color-destructive)); border-radius: 11px; background: var(--color-card); }
 .readout { display: flex; min-height: 36px; flex: 0 0 36px; flex-direction: column; justify-content: center; align-items: flex-end; padding: 2px 10px 3px; }
 .expression { max-width: 100%; overflow: hidden; color: var(--color-text-muted); font-size: 9px; font-variant-numeric: tabular-nums; text-overflow: ellipsis; white-space: nowrap; }
 .result { max-width: 100%; overflow: hidden; color: var(--color-text); font-size: clamp(19px, 7cqh, 25px); font-weight: 650; line-height: 1.05; letter-spacing: -.045em; font-variant-numeric: tabular-nums; text-overflow: ellipsis; white-space: nowrap; }
 .keypad { display: grid; flex: 1; min-height: 0; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(0, 1fr)); gap: 3px; padding: 0 5px 5px; }
-.key { min-width: 0; min-height: 0; border: 0; border-radius: 7px; background: var(--color-muted); color: var(--color-text); font: inherit; font-size: 12px; font-weight: 650; cursor: pointer; transition: background-color 120ms ease, transform 120ms ease; }
-.key:hover { background: var(--color-accent); }
+.key { min-width: 0; min-height: 0; border: 0; border-radius: 7px; background: color-mix(in srgb, var(--color-muted) 88%, var(--color-destructive)); color: var(--color-text); font: inherit; font-size: 12px; font-weight: 650; cursor: pointer; transition: background-color 120ms ease, transform 120ms ease; }
+.key:hover { background: color-mix(in srgb, var(--color-accent) 82%, var(--color-destructive)); }
 .key:active { transform: scale(.96); }
-.key.utility { background: var(--color-accent); color: var(--color-accent-foreground); }
-.key.operator { background: var(--color-accent); color: var(--color-accent-foreground); font-size: 14px; }
-.key.operator.is-selected { background: var(--color-primary); color: var(--color-primary-foreground); }
+.key.utility { background: color-mix(in srgb, var(--color-accent) 84%, var(--color-destructive)); color: var(--color-accent-foreground); }
+.key.operator { background: color-mix(in srgb, var(--color-accent) 80%, var(--color-destructive)); color: var(--color-accent-foreground); font-size: 14px; }
+.key.operator.is-selected { background: color-mix(in srgb, var(--color-primary) 84%, var(--color-destructive)); color: var(--color-primary-foreground); }
 .key.zero { grid-column: span 2; }
-.key.equals { background: var(--color-primary); color: var(--color-primary-foreground); font-size: 14px; }
+.key.equals { background: color-mix(in srgb, var(--color-primary) 82%, var(--color-destructive)); color: var(--color-primary-foreground); font-size: 14px; }
 button:focus-visible { outline: 2px solid var(--focus-blue); outline-offset: 1px; }
 .state-message { align-items: center; justify-content: center; gap: 5px; border: 1px solid var(--color-border); border-radius: 11px; background: var(--color-card); text-align: center; }
 .state-message p { margin: 0; color: var(--color-text); font-size: 11px; }
-.state-icon { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: var(--color-accent); color: var(--color-accent-foreground); font-weight: 800; }
-.state-action { padding: 4px 9px; border: 0; border-radius: 7px; background: var(--color-primary); color: var(--color-primary-foreground); font: inherit; font-size: 10px; font-weight: 700; cursor: pointer; }
+.state-icon { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: color-mix(in srgb, var(--color-accent) 82%, var(--color-destructive)); color: var(--color-accent-foreground); font-weight: 800; }
+.state-action { padding: 4px 9px; border: 0; border-radius: 7px; background: color-mix(in srgb, var(--color-primary) 82%, var(--color-destructive)); color: var(--color-primary-foreground); font: inherit; font-size: 10px; font-weight: 700; cursor: pointer; }
 .loading-panel { gap: 7px; justify-content: center; padding: 10px; border: 1px solid var(--color-border); border-radius: 11px; background: var(--color-card); }
 .skeleton-line, .skeleton-keys { display: block; border-radius: 7px; background: var(--color-muted); animation: breathe 1.25s ease-in-out infinite alternate; }
 .skeleton-line { width: 55%; height: 22px; align-self: flex-end; }
